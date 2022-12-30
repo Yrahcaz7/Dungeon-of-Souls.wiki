@@ -46,7 +46,7 @@ The map you always have, and it lets you pick where you go next after a battle.
 
 Iron Will heals you a bit after every battle, which is very useful (especially for beginners).
 
-More artifacts will appear later **(not implemented yet)**, and you can always look at the tooltip to see what it does.
+More artifacts will appear later, and you can always look at the tooltip to see what it does.
 
 ## The Map
 
