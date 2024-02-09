@@ -24,9 +24,9 @@ An enemy's intent shows what it intends to do on its next turn.
 
 Red with spikes or stars is attack, blue and shield shape means defense (gain shield).
 
-There are others later **(not implemented yet)**, but you can look at the tooltips to see what they are.
+There are others later, but you can look at the tooltips to see what they are.
 
-Use the enemies' predictableness to strategize what cards you play.
+Use the enemies' predictability to strategize what cards you play.
 
 ## Building a Deck
 
