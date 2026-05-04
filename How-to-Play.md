@@ -10,7 +10,7 @@ When you play a card, it does what it says on the card (effects are listed below
 
 - Damage reduces enemies' health, while shield protects your health from attacks.
 
-- Take note that shield goes away at the end of your turn unless something says otherwise.
+- Take note that shield goes away at the start of your turn unless something says otherwise.
 
 - Also, shield on enemies acts the same and goes away at the start of the enemy turn.
 
